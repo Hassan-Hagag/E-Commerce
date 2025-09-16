@@ -1,0 +1,77 @@
+/* body {
+    margin: 0;
+    position: relative;
+}
+.red {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+   position: absolute;
+    left: 200px ;
+    top: 200px;   
+
+}
+
+.blue {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    position: absolute;
+    left: 100px;
+    top: 100px;
+
+}
+.yellow{
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    position: absolute;
+} */
+
+
+
+
+
+/* body {
+    background-color: #ddd;
+}
+.bacon {
+    background-color: red;
+    border-radius: 50%;
+    position: relative;
+    left: 100px;
+ 
+}
+.broccoli:hover {
+    background-color: gold; 
+    
+}
+h1 {
+    color: red;
+    font-size: 50px;
+}
+.center {
+    border-radius: 50%;
+}  */
+
+
+
+
+body{
+    background-color:#E8F8F5;
+}
+hr {
+border-color: rgb(207, 206, 206);
+border-width: 4px;
+height: 3px;
+width: 5%;
+border-style: dotted none none;
+}
+img {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+}
+h1 , h3 {
+    color: rgb(27, 193, 193);
+}
